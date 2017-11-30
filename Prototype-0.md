@@ -1,7 +1,7 @@
+<h3>Please view the rest of the prototype including mock-ups, a video demo, research and pitch presentations, and interview data here: <a href='https://drive.google.com/open?id=1whUONHQgz80A-Q53nTFU2JVCvvdBQ1nz'>Rest of Prototype</a> </h3>
+
+
 <h2>The Description</h2>
-<br>
-Picture and Name
-<br>
 <br>
 <h4>The Persona For Forest Quest</h4>
 <h4>Details​ ​&​ ​Goal</h4><br>
