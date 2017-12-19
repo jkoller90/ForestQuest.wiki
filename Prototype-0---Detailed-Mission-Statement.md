@@ -1,6 +1,5 @@
 <h2>The Why</h2>
-<br>
-<br>
+
     Gamification is an effective practice in keeping users engaged in subject material, whether it be a training module, an educational game, or a traditional video game. Call of Duty 4 was released in 2006 and it was hugely popular not only for its innovative first-person shooting gameplay and design, but also because of its on-screen reward system. If game design is conducted within the parameters of teaching players practically simple and more complex facts and lessons (i.e. school notes and existential questions, respectively), it will be a feat on the side of the developers to have produced a piece of entertainment that offers its players more than mere escapism. To Jonathan Blow, a hugely influential independent game developer who produced Braid and The Witness, this is more than an intriguing means of design. It's an assertion of morals and ethics in design (Blow, 2010). <br>
 
 
