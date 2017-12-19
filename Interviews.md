@@ -36,5 +36,3 @@ multiplayer online roleplaying game) and everyone's a freakin' expert about ever
 of that game. And that game is literally a world that you play in.<br>
 </li>
 </ol>
-
-Yu Hao interview is provided here: https://raw.githubusercontent.com/jkoller90/CS643/master/Prototype0/Interviews/YHInterview.jpg
